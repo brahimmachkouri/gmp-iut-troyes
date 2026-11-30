@@ -7,4 +7,4 @@ image: /images/actualites/les-mercredis-de-l-immersion-gmp.png
 ---
 Le département GMP ouvre ses portes les mercredis 10 & 17 février et 10 & 17 mars 2027.
 
-L'occasion pour un lycéen en terminal de découvrir la formation et de confirmer son choix d'orientation.
+L'occasion pour un lycéen de terminal de découvrir la formation et de confirmer son choix d'orientation.
