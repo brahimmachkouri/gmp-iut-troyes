@@ -139,7 +139,14 @@ h2 { font-size: clamp(2rem, 3.6vw, 3.15rem); line-height: 1.13; letter-spacing: 
 .article-main > .back-link { margin: 0 0 3rem; }
 .article-main h1 { font-size: clamp(2.6rem, 5vw, 4.1rem); line-height: 1.12; letter-spacing: -.05em; margin-bottom: 1rem; }
 .article-lead { color: var(--muted); font-size: 1.23rem; margin-bottom: 2.3rem; }
-.article-image { display: block; width: auto; max-width: 100%; height: auto; max-height: 80vh; margin-bottom: 2rem; }
+.article-image { display: block; width: auto; max-width: 100%; height: auto; max-height: 80vh; }
+.article-image-link { display: block; width: fit-content; max-width: 100%; margin-bottom: 2rem; cursor: zoom-in; }
+/* Visionneuse (modale <dialog>) : image à sa taille d'origine, réduite seulement si elle dépasse l'écran. */
+.visionneuse { padding: 0; border: 0; background: transparent; max-width: 100vw; max-height: 100vh; overflow: visible; cursor: zoom-out; }
+.visionneuse::backdrop { background: rgba(20, 12, 40, .88); }
+.visionneuse img { display: block; width: auto; height: auto; max-width: 95vw; max-height: 95vh; cursor: default; }
+.visionneuse-fermer { position: fixed; top: 12px; right: 12px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: white; color: var(--purple-deep); font-size: 1.8rem; line-height: 1; cursor: pointer; }
+html:has(.visionneuse[open]) { overflow: hidden; }
 .empty-state { max-width: 700px; padding: 1.3rem 1.5rem; border-left: 4px solid var(--orange); background: var(--soft); color: #5b5261; }
 .notfound { padding-block: 7rem; min-height: 60vh; }
 .notfound h1 { font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.1; }
